@@ -18,5 +18,5 @@ It includes:
 
 ## Files
 - `GER_Dashboard.xlsx` → Full interactive Excel dashboard
-- `GER_Dashboard.pdf` → Static view for quick reference
+
 
